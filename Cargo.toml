@@ -8,7 +8,7 @@ license = "MIT"
 
 
 [dependencies]
-rand = "0.8" # Pour générer des mots de passe aléatoires
+rand = "0.9" # Pour générer des mots de passe aléatoires
 inquire = "0.7.5"
 indicatif = "0.17"
 dialoguer = "0.11.0"
